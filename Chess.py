@@ -1,5 +1,5 @@
 # Starting chess board representation
-ChessBoard = [
+ChessBoard = [ 
     ["_", "_", "_", "_", "_", "_", "_", "_"],  # Rank 8 (Black)
     ["_", "_", "_", "_", "_", "_", "_", "_"],  # Rank 7
     ["_", "_", "_", "_", "_", "_", "_", "_"],  # Rank 6
